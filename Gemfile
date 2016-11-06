@@ -1,0 +1,5 @@
+source 'https://rubygems.org'
+gem 'sinatra', '1.4.5'
+gem 'gollum-lib', '4.1.0'
+gem 'rubyzip', '1.1.7'
+gem 'rugged', '0.23.2'
